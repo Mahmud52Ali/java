@@ -1,12 +1,55 @@
-# Java — лабораторные работы
+# CourseHub — практическая работа 4
 
-В репозитории собраны шесть практических работ. Ветка каждой работы содержит исходный код и свой README с инструкцией запуска; отчёты доступны в PDF и DOCX.
+Пятнадцать заданий по исключениям, ресурсам, JUnit и границам ошибок. Каждый пример запускается из `Main` отдельным вызовом. Отчёт: [PDF](output/pdf/Горбачев_ДВ_Отчет_практическая_работа_4.pdf) · [DOCX](output/docx/Горбачев_ДВ_Отчет_практическая_работа_4.docx).
 
-| Работа | Тема | Задания | Материалы | Сдана? |
-|---|---|---:|---|---|
-| №3 | Полиморфизм, композиция и проектирование CourseHub | 1–15 | [код](https://github.com/Mahmud52Ali/java/tree/pr_03) · [PDF](https://github.com/Mahmud52Ali/java/blob/pr_03/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_3.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/pr_03/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_3.docx) | yes |
-| №5 | Коллекции и Generics | 1–15 | [код](https://github.com/Mahmud52Ali/java/tree/feat/lab_03) · [PDF](https://github.com/Mahmud52Ali/java/blob/feat/lab_03/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_5.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/feat/lab_03/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_5.docx) | yes |
-| №7 | Файловый ввод-вывод | 1–9 | [код](https://github.com/Mahmud52Ali/java/tree/feat/pr_07) · [PDF](https://github.com/Mahmud52Ali/java/blob/feat/pr_07/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_7.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/feat/pr_07/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_7.docx) | yes |
-| №8 | Stream API | 1–7 | [код](https://github.com/Mahmud52Ali/java/tree/feat/pr_08) · [PDF](https://github.com/Mahmud52Ali/java/blob/feat/pr_08/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_8.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/feat/pr_08/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_8.docx) | yes |
-| №9 | Многопоточность и синхронизация | 1–6 | [код](https://github.com/Mahmud52Ali/java/tree/pr_09) · [PDF](https://github.com/Mahmud52Ali/java/blob/pr_09/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_9.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/pr_09/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_9.docx) | no |
-| №10 | Future, CompletableFuture и virtual threads | 1–6 | [код](https://github.com/Mahmud52Ali/java/tree/pr_10) · [PDF](https://github.com/Mahmud52Ali/java/blob/pr_10/output/pdf/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10.pdf) · [DOCX](https://github.com/Mahmud52Ali/java/blob/pr_10/output/docx/%D0%93%D0%BE%D1%80%D0%B1%D0%B0%D1%87%D0%B5%D0%B2_%D0%94%D0%92_%D0%9E%D1%82%D1%87%D0%B5%D1%82_%D0%BF%D1%80%D0%B0%D0%BA%D1%82%D0%B8%D1%87%D0%B5%D1%81%D0%BA%D0%B0%D1%8F_%D1%80%D0%B0%D0%B1%D0%BE%D1%82%D0%B0_10.docx) | yes |
+## Запуск
+
+Нужны JDK 21+ и Gradle.
+
+```sh
+gradle clean test run
+```
+
+JUnit Jupiter 5.11.4 подключён через Gradle, как в остальных проектах. В тексте задания 8 указан Maven; тесты используют JUnit Jupiter и запускаются через Gradle.
+
+## Реализация
+
+| № | Демонстрация | Что показывает |
+|---|---|---|
+| 1 | `Task01StackTrace` | Тип и сообщение исключения, четыре метода вызова и исправление отсутствующего курса в исходных данных |
+| 2 | `Task02ExceptionChoices` | Десять решений: checked, unchecked, `Optional` и ошибка, из которой приложение обычно не восстанавливается |
+| 3 | `Task03EnrollmentException` | `EnrollmentRejectedException` хранит ID и reason code, не печатая идентификаторы; причина сохранена в `cause` |
+| 4 | `Task04Finally` | Порядок `return` и `throw` в `try`, `catch` и `finally`; `finally` не возвращает значение |
+| 5 | `Task05Resources` | `AutoCloseable` закрывается после успеха и ошибки; при двух ошибках ошибка `close` становится suppressed |
+| 6 | `Task06ImportBoundary` | `NumberFormatException` оборачивается в `CourseImportException` с номером записи и причиной |
+| 7 | `Task07FailureChoice` | `Optional` для поиска, `Result<Course>` для разбора, checked отказ зачисления, обычное значение цены |
+| 8 | `Task08Aaa` | AAA на `Course.completeHours`; полноценный тест находится в `src/test/java` |
+| 9 | `Task09CourseHours` | Контракт длительности курса: включительный диапазон 1–300 часов |
+| 10 | `Task10CourseCode` | Нормализация кода и отказ для неверной формы |
+| 11 | `Task11RejectedEnrollment` | Проверка полей исключения и отсутствия изменения курса после отказа |
+| 12 | `Task12StableTests` | Тесты изолированы: нет зависимости от порядка, текущей папки или общего изменяемого состояния |
+| 13 | `Task13DecisionTable` | Статус, свободное место, prerequisite и повторная заявка |
+| 14 | `Task14ImportFailures` | Ошибка записи остаётся основной, ошибка закрытия — suppressed; частичный список не публикуется |
+| 15 | `Task15ErrorBoundary` | Ожидаемые ошибки преобразуются в стабильные публичные коды; инфраструктурная причина остаётся во внутреннем журнале |
+
+## Правила зачисления
+
+Правила проверяются по порядку сверху вниз. При отказе состояние курса не меняется.
+
+| Статус | Места | Prerequisite | Повторная заявка | Результат |
+|---|---:|---|---|---|
+| Не `OPEN` | любые | любое | любая | `COURSE_NOT_OPEN` |
+| `OPEN` | любая | любая | да | `ALREADY_ENROLLED` |
+| `OPEN` | нет | любое | нет | `COURSE_FULL` |
+| `OPEN` | есть | не выполнен | нет | `PREREQUISITE_REQUIRED` |
+| `OPEN` | есть | выполнен | нет | зачисление |
+
+Тесты покрывают каждое правило отдельно. Запись в хранилище выполняется до изменения объекта курса, поэтому сбой хранилища не оставляет частичное зачисление.
+
+## Граница ошибок
+
+`DomainValidationException` превращается в `INVALID_REQUEST`; ожидаемый отказ `EnrollmentRejectedException` — в соответствующий reason code; неверная запись импорта — в `IMPORT_REJECTED`; сбой хранилища или чтения — в `SERVICE_UNAVAILABLE`. Внешний результат содержит только стабильный код. Причина исключения сохраняется для внутреннего журнала. Неожиданные ошибки программирования не перехватываются и проявляются вызывающему коду.
+
+Глобальный `catch (Exception)` запрещён: он смешал бы ошибки пользователя, восстанавливаемые инфраструктурные отказы и дефекты программы, а также мог бы скрыть неверную логику под общим ответом.
+
+Тесты создают свои данные внутри каждого запуска, не обращаются к текущей директории и проверяют поля, причины и состояние объектов, а не полный `toString`. JUnit запускает классы и методы в случайном порядке. Параметризованные случаи показывают вход и ожидаемое поведение.
