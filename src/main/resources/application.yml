@@ -1,0 +1,20 @@
+server:
+  address: 127.0.0.1
+
+spring:
+  jackson:
+    datatype:
+      enum:
+        fail-on-numbers-for-enums: true
+    deserialization:
+      fail-on-trailing-tokens: true
+      accept-float-as-int: false
+    mapper:
+      allow-coercion-of-scalars: false
+
+repair:
+  sla:
+    normal: 48h
+    urgent: 8h
+  reports:
+    directory: ./reports

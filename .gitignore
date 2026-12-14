@@ -1,7 +1,22 @@
+# Gradle and build output
 .gradle/
 build/
 out/
+*.class
+
+# Generated workload report and local logs
+/reports/
+*.log
+
+# Editor and IDE state
 .idea/
 *.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Operating system files
 .DS_Store
-/tmp/
+Thumbs.db
+Desktop.ini
